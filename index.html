@@ -6,13 +6,22 @@
     <meta name="robots" content="noindex" />
     <title>George's Street Lower, before and after</title>
     <link rel="icon" href="data:," />
-    <script type="module" crossorigin src="./assets/index-CHI1Z6ze.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CdjBZG5q.css">
+    <script type="module" crossorigin src="./assets/index-C_cH-2AY.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CfgDIgHc.css">
   </head>
   <body>
     <main id="view"></main>
     <p id="rate" hidden></p>
-    <p id="loading">Loading the street</p>
+    <div id="loading" role="progressbar" aria-label="Loading George's Street Lower" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <canvas id="plan-now"></canvas>
+      <div id="wipe"><canvas id="plan-next"></canvas></div>
+      <canvas id="rider"></canvas>
+      <div id="say">
+        <h1 id="loading-name">George's Street Lower</h1>
+        <p id="loading-tip">Switch between before and after at any time.</p>
+        <div id="track"><div id="bar"></div></div>
+      </div>
+    </div>
 
     <div id="top">
       <div id="switch" role="group" aria-label="Which street to show">
@@ -51,12 +60,12 @@
 
     <dialog id="places" aria-labelledby="places-title">
       <div id="plan">
-        <h1 id="places-title" tabindex="-1" autofocus>Go to</h1>
+        <h1 id="places-title" tabindex="-1" autofocus>Where to?</h1>
         <canvas id="map" role="img" aria-label="Map of the scheme, with numbered places and where you are now"></canvas>
       </div>
       <div id="stops">
-        <ol id="place-list"></ol>
-        <p>Green is what the plan changes. Tap any street to go there.</p>
+        <div id="place-list"></div>
+        <p>Green is what changes. Tap any street.</p>
         <button id="close-places" class="main" type="button">Close</button>
       </div>
     </dialog>

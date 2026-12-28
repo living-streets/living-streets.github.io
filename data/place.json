@@ -1,13 +1,14 @@
 {
  "start": {"x": 150, "z": 0.6, "facing": 180},
  "stops": [
-  {"name": "Myrtle Square and hospital", "at": [-68, 1], "facing": 165},
+  {"name": "Myrtle Square", "at": [-68, 1], "facing": 165},
   {"name": "George's Street", "at": [20, 0.8], "facing": 180},
   {"name": "Convent Road", "at": [62, 45], "facing": -92},
-  {"name": "Patrick Street corner", "at": [150, 0.8], "facing": 180},
+  {"name": "Patrick Street", "at": [150, 0.8], "facing": 180},
   {"name": "Cross Avenue", "at": [156, 186.5], "facing": 180},
   {"name": "Tivoli Road", "at": [322, 485.8], "facing": 163}
  ],
+ "opening": {"from": [205, 0.8], "to": [-155, 0.8]},
  "map": {"left": -195, "top": -55, "right": 425, "bottom": 565},
  "strolling": 19,
  "standing": [
