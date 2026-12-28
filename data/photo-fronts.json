@@ -1,0 +1,265 @@
+{
+ "covered": [
+  "58693014-1"
+ ],
+ "fronts": [
+  {
+   "photo": "patrick-tennis.jpg",
+   "line": [
+    123.92,
+    50.61,
+    123.65,
+    45.19
+   ],
+   "below": 0.25,
+   "height": 6.58
+  },
+  {
+   "photo": "patrick-saffron.jpg",
+   "line": [
+    124.21,
+    56.45,
+    123.92,
+    50.61
+   ],
+   "below": 0.25,
+   "height": 6.85
+  },
+  {
+   "photo": "patrick-costello.jpg",
+   "line": [
+    126.48,
+    71.1,
+    126.27,
+    64.04
+   ],
+   "below": 0.25,
+   "height": 5.71
+  },
+  {
+   "photo": "patrick-daniella.jpg",
+   "line": [
+    126.68,
+    77.94,
+    126.48,
+    71.1
+   ],
+   "below": 0.25,
+   "height": 6.4
+  },
+  {
+   "photo": "patrick-kyoto.jpg",
+   "line": [
+    126.89,
+    84.66,
+    126.68,
+    77.94
+   ],
+   "below": 0.25,
+   "height": 8.65
+  },
+  {
+   "photo": "patrick-sunitas.jpg",
+   "line": [
+    127.11,
+    91.7,
+    126.89,
+    84.66
+   ],
+   "below": 0.25,
+   "height": 8.45
+  },
+  {
+   "photo": "patrick-hairbox.jpg",
+   "line": [
+    127.39,
+    101.02,
+    127.11,
+    91.7
+   ],
+   "below": 0.25,
+   "height": 5.2
+  },
+  {
+   "photo": "patrick-domemart.jpg",
+   "line": [
+    127.53,
+    105.48,
+    127.39,
+    101.02
+   ],
+   "below": 0.25,
+   "height": 6.15
+  },
+  {
+   "photo": "patrick-remax.jpg",
+   "line": [
+    127.72,
+    111.71,
+    127.53,
+    105.48
+   ],
+   "below": 0.25,
+   "height": 5.9
+  },
+  {
+   "photo": "patrick-garden.jpg",
+   "line": [
+    128.02,
+    121.52,
+    127.72,
+    111.71
+   ],
+   "below": 0.25,
+   "height": 6.7
+  },
+  {
+   "photo": "patrick-number-18a.jpg",
+   "line": [
+    128.18,
+    126.82,
+    128.02,
+    121.52
+   ],
+   "below": 0.25,
+   "height": 6.65
+  },
+  {
+   "photo": "patrick-marlowe.jpg",
+   "line": [
+    123.65,
+    45.19,
+    123.08,
+    33.92
+   ],
+   "below": 0,
+   "height": 6.9
+  },
+  {
+   "photo": "patrick-gate.jpg",
+   "line": [
+    123.08,
+    33.92,
+    122.98,
+    30.7
+   ],
+   "below": 0,
+   "height": 2.75
+  },
+  {
+   "photo": "patrick-ritz.jpg",
+   "line": [
+    122.9,
+    24.13,
+    122.74,
+    5.9
+   ],
+   "below": 0,
+   "height": 6.3
+  },
+  {
+   "line": [
+    126.3,
+    63.9,
+    115.4,
+    64.25
+   ],
+   "below": 0,
+   "height": 5.6
+  },
+  {
+   "line": [
+    122.98,
+    30.7,
+    122.9,
+    24.13
+   ],
+   "below": 0,
+   "height": 2.75
+  }
+ ],
+ "bodies": {
+  "660579510": 6.38,
+  "660579509": 6.38,
+  "57824397": 5.0,
+  "1152231488": 5.0,
+  "57823928": 5.0,
+  "57824239": 5.0,
+  "57824433": 5.0,
+  "57823973": 5.0,
+  "57824277": 5.0,
+  "57824547": 5.0,
+  "57824193": 5.0,
+  "1152236930": 5.0,
+  "660579512": 6.7,
+  "660579511": 6.1
+ },
+ "photos": [
+  {
+   "id": "5c434791-81e1-40aa-8c75-7f834f023219",
+   "by": "GovernorKeagan",
+   "licence": "CC-BY-SA-4.0",
+   "taken": "2026-06-01"
+  },
+  {
+   "id": "0d8b8126-f147-44cd-8117-929206855277",
+   "by": "GovernorKeagan",
+   "licence": "CC-BY-SA-4.0",
+   "taken": "2026-06-01"
+  },
+  {
+   "id": "148dbafa-2878-4f7c-b5af-51d20fea8007",
+   "by": "GovernorKeagan",
+   "licence": "CC-BY-SA-4.0",
+   "taken": "2026-06-01"
+  },
+  {
+   "id": "279d5307-9763-4315-b76c-c50aa87b7a86",
+   "by": "GovernorKeagan",
+   "licence": "CC-BY-SA-4.0",
+   "taken": "2026-06-01"
+  },
+  {
+   "id": "ae764b7a-29c6-4bc8-87a2-398110f53e83",
+   "by": "GovernorKeagan",
+   "licence": "CC-BY-SA-4.0",
+   "taken": "2026-06-01"
+  },
+  {
+   "id": "71b15399-9825-42d9-a2af-6955f6b88cf1",
+   "by": "GovernorKeagan",
+   "licence": "CC-BY-SA-4.0",
+   "taken": "2026-06-01"
+  },
+  {
+   "id": "d1b97fde-3c2d-48dd-afee-5a6486643af7",
+   "by": "GovernorKeagan",
+   "licence": "CC-BY-SA-4.0",
+   "taken": "2026-06-01"
+  },
+  {
+   "id": "11c9eeb6-8908-4b1c-b212-1286782a46eb",
+   "by": "GovernorKeagan",
+   "licence": "CC-BY-SA-4.0",
+   "taken": "2026-06-01"
+  },
+  {
+   "id": "ce6ffe05-c48c-4591-83cf-1ec1cecf789b",
+   "by": "GovernorKeagan",
+   "licence": "CC-BY-SA-4.0",
+   "taken": "2026-06-01"
+  },
+  {
+   "id": "7b68d19c-ad39-47c1-b9a5-853dddd29ede",
+   "by": "GovernorKeagan",
+   "licence": "CC-BY-SA-4.0",
+   "taken": "2026-06-01"
+  },
+  {
+   "id": "43188fe0-e8a7-4e10-b966-d5d6fb9354d5",
+   "by": "GovernorKeagan",
+   "licence": "CC-BY-SA-4.0",
+   "taken": "2026-06-01"
+  }
+ ]
+}

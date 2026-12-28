@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="robots" content="noindex" />
+    <title>George's Street Lower, before and after</title>
+    <link rel="icon" href="data:," />
+    <script type="module" crossorigin src="./assets/index-DuT9VtWl.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CdjBZG5q.css">
+  </head>
+  <body>
+    <main id="view"></main>
+    <p id="rate" hidden></p>
+    <p id="loading">Loading the street</p>
+
+    <div id="top">
+      <div id="switch" role="group" aria-label="Which street to show">
+        <button id="before" type="button">Before</button>
+        <button id="after" type="button">After</button>
+      </div>
+      <button id="open-places" type="button">Map</button>
+      <button id="sound" type="button" aria-label="Sound" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path class="body" d="M4 9v6h4l5 4V5L8 9z"/><path class="on" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/><path class="off" d="M16.5 9.5l5 5m0-5l-5 5"/></svg>
+      </button>
+    </div>
+
+    <p id="same" class="note" role="status" hidden>This view is the same in both.</p>
+
+    <p id="turned" class="note" role="status" hidden>You can't go any further this way, so we turned you.</p>
+
+    <div id="walk" class="note" role="status" hidden>
+      <p><strong>Off the bike.</strong> <span class="keys">Shift to run.</span><span class="touch">Push right up to run.</span></p>
+    </div>
+
+    <div id="thumb-area"></div>
+
+    <div id="deck">
+      <p id="hint">
+        <span class="keys"><kbd>W</kbd> pedal <kbd>S</kbd> brake, turn round <kbd>A</kbd> <kbd>D</kbd> steer <kbd>B</kbd> switch <kbd>M</kbd> map</span>
+        <span class="touch">Up to move, back to turn</span>
+      </p>
+      <div id="stick" aria-label="Ride and steer"><div id="knob"></div></div>
+      <p id="speedo"><span id="speed">0</span> <span id="pace">km/h</span></p>
+      <footer>
+        <strong>Unofficial visualisation, not produced by dlr County Council.</strong>
+        <span>Traffic, people and shop windows are illustrative. © OpenStreetMap contributors. Ground: GSI, TII (CC BY 4.0), Copernicus. Shop photos: GovernorKeagan, Panoramax (CC BY-SA 4.0).</span>
+        <button id="open-about" type="button">Sources</button>
+      </footer>
+    </div>
+
+    <dialog id="places" aria-labelledby="places-title">
+      <div id="plan">
+        <h1 id="places-title" tabindex="-1" autofocus>Go to</h1>
+        <canvas id="map" role="img" aria-label="Map of the scheme, with numbered places and where you are now"></canvas>
+      </div>
+      <div id="stops">
+        <ol id="place-list"></ol>
+        <p>Green is what the plan changes. Tap any street to go there.</p>
+        <button id="close-places" class="main" type="button">Close</button>
+      </div>
+    </dialog>
+
+    <dialog id="about" aria-labelledby="about-title">
+      <h1 id="about-title" tabindex="-1" autofocus>What is real and what is guessed</h1>
+      <dl>
+        <dt>From the council's drawings</dt>
+        <dd>After: paving, planting beds, trees, seats, lamps and bike stands.</dd>
+        <dt>From open data</dt>
+        <dd>Building outlines, shop names, benches and ground levels. Eleven shopfronts on Patrick Street are photos from June 2026.</dd>
+        <dt>Guessed</dt>
+        <dd>All other shopfronts, today's kerbs, parking and road markings, the markings in After, all traffic and people, plant types, lamp and seat styles. Every sound is made up and is not a measure of real noise.</dd>
+      </dl>
+      <p>Both versions use the same weather, light and number of people. After shows the street once deliveries end at 11am.</p>
+      <p class="credit">
+        Buildings and street furniture © OpenStreetMap contributors, ODbL. Contains Irish Public Sector Data (Geological
+        Survey Ireland &amp; Transport Infrastructure Ireland) licensed under a Creative Commons Attribution 4.0
+        International (CC BY 4.0) licence. Layout measured from the Dún Laoghaire Living Streets Part 8 drawings, as amended.
+        Contains modified Copernicus data: Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH
+        2014-2018, provided under COPERNICUS by the European Union and ESA; all rights reserved.
+        Patrick Street shopfront photos by GovernorKeagan on Panoramax, straightened and cropped, licensed under
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+      </p>
+      <button id="close-about" class="main" type="button">Back to the street</button>
+    </dialog>
+  </body>
+</html>
