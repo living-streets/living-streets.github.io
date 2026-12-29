@@ -9,6 +9,12 @@
   {"name": "Tivoli Road", "at": [322, 485.8], "facing": 163}
  ],
  "opening": {"from": [205, 0.8], "to": [-155, 0.8]},
+ "carFree": {"from": [-101.7, 0.8], "to": [122, 0.8], "label": "220 m car-free"},
+ "parts": [
+  {"name": "George's Street Lower", "note": "220 m car-free", "at": [11, 0.8], "side": "above"},
+  {"name": "Cross Avenue", "at": [110, 184], "side": "left"},
+  {"name": "Tivoli Road", "at": [326, 478], "side": "below"}
+ ],
  "map": {"left": -195, "top": -55, "right": 425, "bottom": 565},
  "strolling": 19,
  "standing": [
